@@ -35,7 +35,7 @@ outputs:
       host:
         - capnproto
       run_exports:
-        - ${{ pin_subpackage("uhdm", upper_bound="x") }}
+        - ${{ pin_subpackage("uhdm", upper_bound="x.x") }}
     tests:
       - script:
           - test -f $PREFIX/bin/uhdm-cmp
@@ -67,7 +67,7 @@ outputs:
         - orderedmultidict
         - ${{ pin_subpackage("uhdm", exact=True) }}
       run_exports:
-        - ${{ pin_subpackage("uhdm", upper_bound="x") }}
+        - ${{ pin_subpackage("uhdm", upper_bound="x.x") }}
     tests:
       - python:
           imports:
